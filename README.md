@@ -49,7 +49,7 @@ docs/
 
 ## Prerequisites
 
-- Node.js 20+
+- Node.js 22.18+ (Node 20 reached end of life in April 2026; `npm test` loads TypeScript files directly, which needs 22.18 or later)
 - npm
 - Supabase project (URL + anon key)
 
